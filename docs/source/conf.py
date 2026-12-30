@@ -24,6 +24,8 @@ intersphinx_mapping = {
     'sphinx': ('https://www.sphinx-doc.org/en/master/', None),
 }
 intersphinx_disabled_domains = ['std']
+# Seconds to wait on a stalled inventory server. Sphinx's default is no limit.
+intersphinx_timeout = 10
 
 templates_path = ['_templates']
 
